@@ -19,4 +19,7 @@ Diagrama cazurilor de utilizare este disponibilă în directorul `diagrams/` (`d
 ## Prototipul Figma
 - **Prototip interactiv (Figma):** [Deschide prototipul în Figma](LINKUL_TAU_FIGMA)[cite: 1]
 - **Export ecrane:** disponibile în folderul `prototype/`
-- 
+
+
+Link Figman https://www.figma.com/design/rCoQEnQYwha0TECD9C7FVJ/Gestionarea-unei-biblioteci?node-id=0-1&t=7cbyuJ6bQbvZMaYG-1
+
